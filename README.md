@@ -1,4 +1,4 @@
-# system-health-check 🐚🔍
+# system-health-check 🔍
 
 A simple **Bash-based system health check script** for Linux systems.
 It provides a quick overview of system resource usage and potential issues.
